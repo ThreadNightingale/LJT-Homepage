@@ -8,4 +8,20 @@
 
 # Basic Site Settings
 locale                   : "en-US"
+site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Junteng Liu"
+title_separator          : "-"
+name                     : "Junteng Liu"
+description              : "Junteng Liu's academic homepage"
+url                      : https://threadnightingale.github.io
+baseurl                  : "/LJT-Homepage"
+repository               : "ThreadNightingale/LJT-Homepage"
+
+# Site Author - The following control what appear as part of the author content on the side bar.
+author:
+  avatar           : "profile.png"
+  name             : "Junteng Liu"
+  bio              : "Ph.D. candidate in Computer Science at HKUST"
+  location         : "Hong Kong"
+  employer         : "Hong Kong University of Science and Technology"
+  email            : "jliugi@connect.ust.hk"
