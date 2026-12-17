@@ -66,7 +66,7 @@ My research focuses on natural language processing and machine learning. My rese
    - Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
    - *NeurIPS 2023*.
 
-The complete publication list is also available on the [Publications](/publications/) page and on my [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) profile.
+The complete publication list is also available on the [Publications](publications/) page and on my [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) profile.
 
 ## Contact
 
